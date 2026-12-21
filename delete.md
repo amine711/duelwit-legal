@@ -17,7 +17,7 @@ Your account is erased from our servers straight away, and the game data on your
 
 ## Without the app
 
-If you no longer have the app, email us at the support email shown on our store listing, with the subject **Delete my DuelWit account**. Include your friend code if you know it, so we can find your account. We delete it within 30 days and reply to confirm.
+If you no longer have the app, email us at [crystalclearlabs.apps@gmail.com](mailto:crystalclearlabs.apps@gmail.com), with the subject **Delete my DuelWit account**. Include your friend code if you know it, so we can find your account. We delete it within 30 days and reply to confirm.
 
 ## What is deleted
 

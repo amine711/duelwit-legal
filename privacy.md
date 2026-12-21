@@ -4,9 +4,9 @@ title: DuelWit Privacy Policy
 
 # DuelWit Privacy Policy
 
-**Last updated:** 19 December 2026  
+**Last updated:** 21 December 2026  
 **App:** DuelWit (iOS and Android)  
-**Who we are:** DuelWit is made by Crystal Clear Labs, an independent developer studio based in Doha, Qatar ("we", "us"). Contact: the support email shown on our app store listing.
+**Who we are:** DuelWit is made by Crystal Clear Labs, an independent developer studio based in Doha, Qatar ("we", "us"). Contact: [crystalclearlabs.apps@gmail.com](mailto:crystalclearlabs.apps@gmail.com).
 
 ## 1. The short version
 
@@ -21,6 +21,7 @@ title: DuelWit Privacy Policy
 | Data | Example | Why we need it | Legal basis (GDPR / UK GDPR) |
 |---|---|---|---|
 | Anonymous account ID and sign-in tokens | a random ID like 7f3c... | To save progress and run online duels | Contract (providing the game) |
+| Sign-in details (optional) | if you choose Google, Apple or email sign-in: your email address, and from Google or Apple your account ID and, if shared, your name and profile picture | To let you sign in and keep your progress on a new phone | Contract |
 | Profile you choose | display name, avatar, frame, country flag, titles and badges | Shown to other players in duels and rankings | Contract |
 | Country | the flag you pick (first suggested from your device's region setting) | Country rankings and Country Cup | Contract |
 | Game data | matches, answers, answer times, scores, ratings, streaks, chest and item history, friend codes and friend challenges | To run fair matches, rankings and rewards | Contract |
@@ -33,7 +34,11 @@ title: DuelWit Privacy Policy
 
 We do not collect your contacts, photos, precise location, microphone or camera.
 
-## 3. Ads
+## 3. Sign in with Google or Apple
+
+Signing in is optional; you can play as a guest. If you sign in with Google, we ask only for the basic scopes `openid`, `email` and `profile`. We use that data **only** to create and secure your DuelWit account and show your account email in Settings. We do not use Google user data for ads, do not sell it, and do not share it except with Supabase, which runs our sign-in. DuelWit's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Sign in with Apple works the same way, and you can choose Apple's "Hide My Email".
+
+## 3a. Ads
 
 DuelWit is free and funded by light ads (about one full-screen ad every five games, never during a match) and optional cosmetic purchases.
 
@@ -66,13 +71,13 @@ We do not sell personal data or share it for cross-context behavioural advertisi
 
 ## 6. Children and teens
 
-- DuelWit is **not for children under 13**. If the age screen shows you are under 13, you cannot create an account. If we learn that a child under 13 has given us personal data, we delete it. Parents can email us at the support email shown on our app store listing.
+- DuelWit is **not for children under 13**. If the age screen shows you are under 13, you cannot create an account. If we learn that a child under 13 has given us personal data, we delete it. Parents can email us at [crystalclearlabs.apps@gmail.com](mailto:crystalclearlabs.apps@gmail.com).
 - For players aged 13 to 17: no personalised ads, no free-text chat, and parental consent for purchases where the law or the app store requires it (for example, in some US states the app store asks a parent first).
 - In the EEA, if the local age of digital consent is above 13 (up to 16), we rely on contract rather than consent for gameplay data, and we ask a parent's consent where the law requires it.
 
 ## 7. Your rights
 
-Depending on where you live (Qatar PDPPL, EU/UK GDPR, US state laws such as the CCPA), you can: see the data we hold, correct it, delete it, download it, object to or limit some uses, and withdraw consent. Most of this is in **Settings**. For anything else, email us at the support email shown on our app store listing; we reply within 30 days. You can also complain to your data protection authority (in Qatar: the National Data Privacy Office of the National Cyber Security Agency; in the EU: your local DPA; in the UK: the ICO).
+Depending on where you live (Qatar PDPPL, EU/UK GDPR, US state laws such as the CCPA), you can: see the data we hold, correct it, delete it, download it, object to or limit some uses, and withdraw consent. Most of this is in **Settings**. For anything else, email us at [crystalclearlabs.apps@gmail.com](mailto:crystalclearlabs.apps@gmail.com); we reply within 30 days. You can also complain to your data protection authority (in Qatar: the National Data Privacy Office of the National Cyber Security Agency; in the EU: your local DPA; in the UK: the ICO).
 
 ## 8. Security
 
@@ -88,4 +93,4 @@ If we change this policy in a way that matters, we will show a notice in the app
 
 ## 11. Contact
 
-Crystal Clear Labs, Doha, Qatar · support email: see our app store listing
+Crystal Clear Labs, Doha, Qatar · support email: [crystalclearlabs.apps@gmail.com](mailto:crystalclearlabs.apps@gmail.com)

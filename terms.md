@@ -79,4 +79,4 @@ If you got DuelWit from the Apple App Store: these terms are between you and us,
 
 ## 14. Contact
 
-Crystal Clear Labs · support email: see our app store listing · Doha, Qatar
+Crystal Clear Labs · support email: [crystalclearlabs.apps@gmail.com](mailto:crystalclearlabs.apps@gmail.com) · Doha, Qatar
