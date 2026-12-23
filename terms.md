@@ -4,7 +4,7 @@ title: DuelWit Terms of Service
 
 # DuelWit Terms of Service
 
-**Last updated:** 19 December 2026  
+**Last updated:** 23 December 2026  
 These terms are an agreement between you and Crystal Clear Labs, Doha, Qatar ("DuelWit", "we"). By playing DuelWit you accept them. If you do not agree, please do not use the app.
 
 ## 1. Who can play
