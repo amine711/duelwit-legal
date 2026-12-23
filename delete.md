@@ -24,7 +24,7 @@ If you no longer have the app, email us at [crystalclearlabs.apps@gmail.com](mai
 - Your anonymous account ID and sign-in
 - Your profile: display name, avatar, flag, titles and badges
 - Your progress, ratings, rankings, Ink balance and items
-- Your matches, recorded runs, friends, friend codes and challenges
+- Your matches, recorded runs, friends, friend codes, challenges and friend series
 - Any reports and blocks you made
 
 ## What we keep, and for how long
