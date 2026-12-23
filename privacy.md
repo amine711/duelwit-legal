@@ -24,7 +24,7 @@ title: DuelWit Privacy Policy
 | Sign-in details (optional) | if you choose Google, Apple or email sign-in: your email address, and from Google or Apple your account ID and, if shared, your name and profile picture | To let you sign in and keep your progress on a new phone | Contract |
 | Profile you choose | display name, avatar, frame, country flag, titles and badges | Shown to other players in duels and rankings | Contract |
 | Country | the flag you pick (first suggested from your device's region setting) | Country rankings and Country Cup | Contract |
-| Game data | matches, answers, answer times, scores, ratings, streaks, chest and item history, friend codes and friend challenges | To run fair matches, rankings and rewards | Contract |
+| Game data | matches, answers, answer times, scores, ratings, streaks, chest and item history, friend codes, the friends on your list, friend challenges and friend series | To run fair matches, rankings and rewards | Contract |
 | Fair-play signals | answer timing patterns, match quits, reconnects | To detect cheating and protect fair rankings | Legitimate interests (fair play) |
 | Age range | your age band from the age screen or from Apple/Google age signals where the law requires them | To keep under-13s out and to turn off personalised ads for under-18s | Legal obligation |
 | Purchase records (when purchases open; not collected today) | which cosmetic item you bought, a purchase token from Apple or Google | To deliver and restore your items. We never see your card details | Contract |
@@ -32,7 +32,9 @@ title: DuelWit Privacy Policy
 | Technical data | app version, device type | To fix bugs and keep the service secure | Legitimate interests |
 | Support messages | your email and message if you contact us | To answer you | Legitimate interests / consent |
 
-We do not collect your contacts, photos, precise location, microphone or camera.
+We do not read your phone's address book, photos, precise location, microphone or camera. Your friend list in DuelWit holds only players you add in the game.
+
+**Reminders:** if you turn on reminders, your phone sets and shows them itself. We do not send push messages and do not collect a notification token. You can turn them off in the app or in your phone's settings.
 
 ## 3. Sign in with Google or Apple
 
@@ -54,7 +56,7 @@ DuelWit is free and funded by light ads (about one full-screen ad every five gam
 | Supabase (our database and sign-in provider) | account ID, profile, game data | EU (Frankfurt, Germany) |
 | Google AdMob | advertising data described above | worldwide, mainly USA |
 | Apple App Store / Google Play | purchase and age-signal data they already hold | their own regions |
-| Other players | display name, avatar, frame, flag, titles, ratings, match results | in the app |
+| Other players | display name, avatar, frame, flag, titles, ratings, match results. Friends who have both added each other can also see each other's Daily Ten and friend series results | in the app |
 | Authorities | only if the law requires it | - |
 
 We do not sell personal data or share it for cross-context behavioural advertising beyond the ad setup above. Some partners are outside your country (for example in the USA). Where the law requires, transfers rely on safeguards such as the EU Standard Contractual Clauses or the EU-US Data Privacy Framework.
