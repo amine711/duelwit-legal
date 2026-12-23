@@ -4,7 +4,7 @@ title: DuelWit Terms of Service
 
 # DuelWit Terms of Service
 
-**Last updated:** 19 December 2026  
+**Last updated:** 23 December 2026  
 These terms are an agreement between you and Crystal Clear Labs, Doha, Qatar ("DuelWit", "we"). By playing DuelWit you accept them. If you do not agree, please do not use the app.
 
 ## 1. Who can play
@@ -55,7 +55,7 @@ The free game includes ads. We keep them light and out of matches. Players under
 
 ## 8. Trivia accuracy
 
-We check our questions carefully, but mistakes happen. Use the **Report question** button. Corrections may change past results only if we decide so for fairness.
+We check our questions carefully, but mistakes happen. Email us if you spot one. Corrections may change past results only if we decide so for fairness.
 
 ## 9. Changes and availability
 

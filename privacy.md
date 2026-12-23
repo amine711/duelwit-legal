@@ -4,7 +4,7 @@ title: DuelWit Privacy Policy
 
 # DuelWit Privacy Policy
 
-**Last updated:** 21 December 2026  
+**Last updated:** 23 December 2026  
 **App:** DuelWit (iOS and Android)  
 **Who we are:** DuelWit is made by Crystal Clear Labs, an independent developer studio based in Doha, Qatar ("we", "us"). Contact: [crystalclearlabs.apps@gmail.com](mailto:crystalclearlabs.apps@gmail.com).
 
@@ -27,9 +27,9 @@ title: DuelWit Privacy Policy
 | Game data | matches, answers, answer times, scores, ratings, streaks, chest and item history, friend codes and friend challenges | To run fair matches, rankings and rewards | Contract |
 | Fair-play signals | answer timing patterns, match quits, reconnects | To detect cheating and protect fair rankings | Legitimate interests (fair play) |
 | Age range | your age band from the age screen or from Apple/Google age signals where the law requires them | To keep under-13s out and to turn off personalised ads for under-18s | Legal obligation |
-| Purchase records | which cosmetic item you bought, a purchase token from Apple or Google | To deliver and restore your items. We never see your card details | Contract |
-| Advertising data (via Google AdMob) | advertising ID (only with your consent where required), device model, OS, approximate location from IP, ad interactions | To show ads, cap how often you see them, and measure them | Consent (EEA/UK/Switzerland), legitimate interests elsewhere |
-| Technical data | app version, device type, crash and error reports | To fix bugs and keep the service secure | Legitimate interests |
+| Purchase records (when purchases open; not collected today) | which cosmetic item you bought, a purchase token from Apple or Google | To deliver and restore your items. We never see your card details | Contract |
+| Advertising data (via Google AdMob) | advertising ID (only with your consent where required), device model, OS, approximate location from IP, ad interactions, the ads library's own diagnostics | To show ads, cap how often you see them, and measure them | Consent (EEA/UK/Switzerland), legitimate interests elsewhere |
+| Technical data | app version, device type | To fix bugs and keep the service secure | Legitimate interests |
 | Support messages | your email and message if you contact us | To answer you | Legitimate interests / consent |
 
 We do not collect your contacts, photos, precise location, microphone or camera.
@@ -44,7 +44,7 @@ DuelWit is free and funded by light ads (about one full-screen ad every five gam
 
 - **Under 18:** we tell our ad partner to treat your ad requests as age-restricted, which turns off personalised ads, remarketing and some data sharing.
 - **EEA, UK and Switzerland:** we ask for your consent through a Google-certified consent tool before any personalised ads. You can change your choice any time in **Settings > Privacy choices**.
-- **iPhone:** we ask permission (App Tracking Transparency) before using your advertising identifier. Saying no does not limit the game.
+- **iPhone:** the current iPhone version shows no ads and does not use your advertising identifier.
 - Ad partner: Google AdMob. Its privacy policy: https://policies.google.com/technologies/ads
 
 ## 4. Who we share data with
@@ -65,8 +65,7 @@ We do not sell personal data or share it for cross-context behavioural advertisi
 |---|---|
 | Account, profile, progress | until you delete your account, or after **24 months** with no sign-in |
 | Match records used for rankings and anti-cheat | 24 months, then aggregated or deleted |
-| Purchase records | as long as tax and store rules require (up to 10 years for the record of the sale, without game data) |
-| Crash reports | 90 days |
+| Purchase records (when purchases open) | as long as tax and store rules require (up to 10 years for the record of the sale, without game data) |
 | Support emails | 2 years after the conversation ends |
 
 ## 6. Children and teens
