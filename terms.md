@@ -55,7 +55,7 @@ The free game includes ads. We keep them light and out of matches. Players under
 
 ## 8. Trivia accuracy
 
-We check our questions carefully, but mistakes happen. Use the **Report question** button. Corrections may change past results only if we decide so for fairness.
+We check our questions carefully, but mistakes happen. Email us if you spot one. Corrections may change past results only if we decide so for fairness.
 
 ## 9. Changes and availability
 
