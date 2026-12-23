@@ -28,7 +28,7 @@ title: DuelWit Privacy Policy
 | Fair-play signals | answer timing patterns, match quits, reconnects | To detect cheating and protect fair rankings | Legitimate interests (fair play) |
 | Age range | your age band from the age screen or from Apple/Google age signals where the law requires them | To keep under-13s out and to turn off personalised ads for under-18s | Legal obligation |
 | Purchase records (when purchases open; not collected today) | which cosmetic item you bought, a purchase token from Apple or Google | To deliver and restore your items. We never see your card details | Contract |
-| Advertising data (via Google AdMob) | advertising ID (only with your consent where required), device model, OS, approximate location from IP, ad interactions | To show ads, cap how often you see them, and measure them | Consent (EEA/UK/Switzerland), legitimate interests elsewhere |
+| Advertising data (via Google AdMob) | advertising ID (only with your consent where required), device model, OS, approximate location from IP, ad interactions, the ads library's own diagnostics | To show ads, cap how often you see them, and measure them | Consent (EEA/UK/Switzerland), legitimate interests elsewhere |
 | Technical data | app version, device type | To fix bugs and keep the service secure | Legitimate interests |
 | Support messages | your email and message if you contact us | To answer you | Legitimate interests / consent |
 
